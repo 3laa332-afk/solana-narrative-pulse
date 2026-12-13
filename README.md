@@ -1,5 +1,7 @@
 # Solana Narrative & Sector Pulse
 
+> **Live demo:** [https://solana-narrative-pulse-theta.vercel.app/](https://solana-narrative-pulse-theta.vercel.app/)
+
 **Live Solana ecosystem sector-rotation analytics — built with the CoinGecko API for the CoinGecko × Superteam Long Tail Hackathon.**
 
 Every day, liquidity rotates between Solana narratives: meme coins catch fire, AI agents trend, DePIN grinds, RWAs quietly accumulate. **Solana Narrative & Sector Pulse** turns raw CoinGecko category data into an instant answer to one question: *which Solana sector is winning liquidity rotation today — and why?*
